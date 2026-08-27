@@ -1,1 +1,2 @@
 b2 modified in master
+modified b2
